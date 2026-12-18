@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "agh-synapse",
+  "version": "0.5.13",
+  "canonicalId": "npm:dsh-synapse@0.5.13",
+  "originRepo": "liangmianya/dsh-synapse",
+  "sourceDigest": "sha256:031f28547f3d24a97c6c7e78bd434ecefeba70f177d11b0851e76127cc240035",
+  "candidateDigest": "sha256:5249dc8539638367ddc43cd0b7ce239663518643515e8c06e5db28ee21c24e26",
+  "updatedAt": "2026-12-18T10:03:02.149Z"
+}

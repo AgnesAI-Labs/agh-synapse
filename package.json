@@ -1,0 +1,58 @@
+{
+  "name": "agh-synapse",
+  "version": "0.5.13",
+  "description": "会话地图（Synapse）的数据与接口契约随包技能：工作区/线程/分支图、会话事件投影、正文分页与跨进程存储锁。",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/liangmianya/dsh-synapse"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "id": "ext:agh-synapse/main",
+        "inject": [
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "会话地图",
+          "summary": "会话地图的工作区图、事件投影、正文分页与存储锁契约。",
+          "description": "注册 synapse 技能：说明工作区/线程/分支图的存储形态与版本迁移、会话事件到画布卡片的投影规则（注入行剔除、工具过程折叠、预览截断与来源序号）、正文按需分页与体积上限、以及跨进程写入锁与可读错误的约定。地图自身的网页界面与宿主路由属于宿主 UI 面，本包不声明。",
+          "locales": {
+            "zh-CN": {
+              "displayName": "会话地图",
+              "summary": "会话地图的工作区图、事件投影、正文分页与存储锁契约。",
+              "description": "注册 synapse 技能：说明工作区/线程/分支图的存储形态与版本迁移、会话事件到画布卡片的投影规则（注入行剔除、工具过程折叠、预览截断与来源序号）、正文按需分页与体积上限、以及跨进程写入锁与可读错误的约定。地图自身的网页界面与宿主路由属于宿主 UI 面，本包不声明。"
+            },
+            "en": {
+              "displayName": "Synapse workspace map",
+              "summary": "Workspace graph, event projection, body paging and store-lock contracts for the Synapse conversation map.",
+              "description": "Registers the synapse skill: workspace/thread/branch graph storage with version migration, session-event projection into canvas cards (injected-row rejection, tool process folding, preview truncation and source sequence), on-demand body paging with size limits, and cross-process write locks with readable errors. The map's own web UI and host routes belong to a host UI surface and are not declared here."
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "skills"
+    ],
+    "metadata": {
+      "displayName": "会话地图",
+      "summary": "会话地图的工作区图、事件投影、正文分页与存储锁契约。",
+      "description": "注册 synapse 技能：工作区/线程/分支图、事件投影、正文分页与存储锁的完整契约。"
+    }
+  }
+}
